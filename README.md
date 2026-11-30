@@ -249,6 +249,7 @@ _Last 10 accepted submissions_
 | [0778-swim-in-rising-water](https://github.com/AdityaMishra001/ds-algo/tree/master/0778-swim-in-rising-water) |
 | [1020-number-of-enclaves](https://github.com/AdityaMishra001/ds-algo/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/AdityaMishra001/ds-algo/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/AdityaMishra001/ds-algo/tree/master/2076-process-restricted-friend-requests) |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/AdityaMishra001/ds-algo/tree/master/2503-maximum-number-of-points-from-grid-queries) |
 ## Graph Theory
 |  |
@@ -258,6 +259,7 @@ _Last 10 accepted submissions_
 | [0547-number-of-provinces](https://github.com/AdityaMishra001/ds-algo/tree/master/0547-number-of-provinces) |
 | [0802-find-eventual-safe-states](https://github.com/AdityaMishra001/ds-algo/tree/master/0802-find-eventual-safe-states) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/AdityaMishra001/ds-algo/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [2076-process-restricted-friend-requests](https://github.com/AdityaMishra001/ds-algo/tree/master/2076-process-restricted-friend-requests) |
 ## Dynamic Programming
 |  |
 | ------- |
