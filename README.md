@@ -179,6 +179,7 @@ _Last 10 accepted submissions_
 | [0410-split-array-largest-sum](https://github.com/AdityaMishra001/ds-algo/tree/master/0410-split-array-largest-sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AdityaMishra001/ds-algo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/AdityaMishra001/ds-algo/tree/master/0463-island-perimeter) |
+| [0493-reverse-pairs](https://github.com/AdityaMishra001/ds-algo/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/AdityaMishra001/ds-algo/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/AdityaMishra001/ds-algo/tree/master/0542-01-matrix) |
 | [0722-remove-comments](https://github.com/AdityaMishra001/ds-algo/tree/master/0722-remove-comments) |
@@ -224,6 +225,7 @@ _Last 10 accepted submissions_
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/AdityaMishra001/ds-algo/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/AdityaMishra001/ds-algo/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/AdityaMishra001/ds-algo/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/AdityaMishra001/ds-algo/tree/master/0912-sort-an-array) |
 | [1382-balance-a-binary-search-tree](https://github.com/AdityaMishra001/ds-algo/tree/master/1382-balance-a-binary-search-tree) |
 ## Greedy
@@ -243,6 +245,7 @@ _Last 10 accepted submissions_
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/AdityaMishra001/ds-algo/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaMishra001/ds-algo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0410-split-array-largest-sum](https://github.com/AdityaMishra001/ds-algo/tree/master/0410-split-array-largest-sum) |
+| [0493-reverse-pairs](https://github.com/AdityaMishra001/ds-algo/tree/master/0493-reverse-pairs) |
 | [0778-swim-in-rising-water](https://github.com/AdityaMishra001/ds-algo/tree/master/0778-swim-in-rising-water) |
 | [1382-balance-a-binary-search-tree](https://github.com/AdityaMishra001/ds-algo/tree/master/1382-balance-a-binary-search-tree) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AdityaMishra001/ds-algo/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -412,10 +415,12 @@ _Last 10 accepted submissions_
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/AdityaMishra001/ds-algo/tree/master/0493-reverse-pairs) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/AdityaMishra001/ds-algo/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 ## Segment Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/AdityaMishra001/ds-algo/tree/master/0493-reverse-pairs) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/AdityaMishra001/ds-algo/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AdityaMishra001/ds-algo/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Counting
@@ -468,6 +473,7 @@ _Last 10 accepted submissions_
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/AdityaMishra001/ds-algo/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/AdityaMishra001/ds-algo/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/AdityaMishra001/ds-algo/tree/master/0912-sort-an-array) |
 ## Design
 |  |
@@ -553,6 +559,7 @@ _Last 10 accepted submissions_
 ## Ordered Set
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/AdityaMishra001/ds-algo/tree/master/0493-reverse-pairs) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AdityaMishra001/ds-algo/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 ## Queue
 |  |
@@ -567,4 +574,8 @@ _Last 10 accepted submissions_
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AdityaMishra001/ds-algo/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/AdityaMishra001/ds-algo/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
