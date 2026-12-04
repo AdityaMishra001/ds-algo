@@ -39,6 +39,7 @@ _Last 10 accepted submissions_
 | [0036-valid-sudoku](https://github.com/AdityaMishra001/ds-algo/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/AdityaMishra001/ds-algo/tree/master/0037-sudoku-solver) |
 | [0138-copy-list-with-random-pointer](https://github.com/AdityaMishra001/ds-algo/tree/master/0138-copy-list-with-random-pointer) |
+| [0205-isomorphic-strings](https://github.com/AdityaMishra001/ds-algo/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/AdityaMishra001/ds-algo/tree/master/0229-majority-element-ii) |
 | [0432-all-oone-data-structure](https://github.com/AdityaMishra001/ds-algo/tree/master/0432-all-oone-data-structure) |
 | [0840-magic-squares-in-grid](https://github.com/AdityaMishra001/ds-algo/tree/master/0840-magic-squares-in-grid) |
@@ -436,6 +437,7 @@ _Last 10 accepted submissions_
 | [0006-zigzag-conversion](https://github.com/AdityaMishra001/ds-algo/tree/master/0006-zigzag-conversion) |
 | [0022-generate-parentheses](https://github.com/AdityaMishra001/ds-algo/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/AdityaMishra001/ds-algo/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/AdityaMishra001/ds-algo/tree/master/0205-isomorphic-strings) |
 | [0722-remove-comments](https://github.com/AdityaMishra001/ds-algo/tree/master/0722-remove-comments) |
 | [1021-remove-outermost-parentheses](https://github.com/AdityaMishra001/ds-algo/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/AdityaMishra001/ds-algo/tree/master/1202-smallest-string-with-swaps) |
